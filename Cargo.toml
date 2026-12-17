@@ -70,7 +70,7 @@ test-utils = [
 full = ["test-utils"]
 
 [dependencies]
-itertools = { version = "0.15" }
+itertools = { version = "0.16" }
 opentelemetry_0_26 = { package = "opentelemetry", version = "0.26", default-features = false, features = [
     "metrics",
 ], optional = true }
